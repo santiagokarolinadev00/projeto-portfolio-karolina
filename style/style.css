@@ -1,0 +1,766 @@
+/* ESTILO GERAL */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body {
+  overflow-x: hidden;
+}
+
+body {
+    background-color: #1c1b1b;
+    height: 100vh;
+}
+
+.interface {
+    max-width: 1280px;
+    margin: 0 auto;
+}
+
+.flex {
+    display: flex;
+}
+
+.btn-contato button {
+    padding: 10px 30px;
+    font-size: 18px;
+    font-weight: 500;
+    background-color: #4f05e4;
+    border: 0;
+    color: #ffffff;
+    border-radius: 30px;
+    cursor: pointer;
+    transition: .2s;
+}
+
+button:hover, form .btn-enviar input:hover {
+    box-shadow: 0px 0px 8px #4f05e4;
+    transform: scale(1.05);
+}
+
+h2.titulo {
+    color: #ffffff;
+    font-size: 34px;
+    text-align: center;
+}
+
+h2.titulo span {
+    color: #4f05e4;
+}
+
+.btn-social button {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    border: none;
+    background-color: #4f05e4;
+    cursor: pointer;
+    margin: 0 5px;
+    transition: .2s;
+}
+
+.btn-social a {
+    text-decoration: none;
+}
+
+.btn-social button img {
+    width: 35px;
+    height: 35px;
+}
+
+/* ESTILO HEADER */
+
+header {
+    padding: 40px 4%;
+}
+
+header > .interface {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header a {
+    color: #7d7d7d;
+    text-decoration: none;
+    font-size: 18px;
+    display: inline-block;
+
+}
+
+header nav.menu-desktop a:hover {
+    color: #ffffff;
+    transform: scale(1.05);
+    transition: .2s;
+}
+
+header nav.menu-desktop ul {
+    list-style-type: none;
+}
+
+header nav.menu-desktop ul li {
+    display: inline-block;
+    padding: 0 40px;
+}
+
+.btn-contato button:hover {
+    box-shadow: 0px 0px 8px #4f05e4;
+}
+
+header .logo img {
+    width: 80px;
+    height: 80px;
+}
+
+/* ESTILO MENU MOBILE */
+
+.btn-abrir-menu{
+  width: 44px;
+  height: 44px;
+  border: 0;
+  background: transparent;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 6px;
+}
+
+.btn-abrir-menu .bar{
+  display: block;          
+  width: 26px;
+  height: 3px;
+  background: #4f05e4;   
+}
+
+.btn-abrir-menu:focus,
+.btn-abrir-menu:focus-visible{
+  outline: none;
+  box-shadow: none;
+}
+
+.menu-mobile {
+    display: flex;
+    flex-direction: column;
+    background-color: #1c1b1b;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    right: 0;
+    z-index: 999999;
+    width: 0%;
+    overflow: hidden;
+    transition: .2s;
+}
+
+.menu-mobile.abrir-menu {
+    width: 60%;
+}
+
+.menu-mobile.abrir-menu ~ .overlay-menu {
+    display: block;
+}
+
+.menu-mobile .btn-fechar span {
+    margin: 20px;
+    font-size: 30px;
+    display: block;
+    color: #4f05e4;
+}
+
+.menu-mobile nav ul {
+    text-align: right;
+}
+
+.menu-mobile nav ul li {
+  display: block;    /* anula inline-block */
+  padding: 0;        /* remove o padding grande do desktop */
+}
+
+.menu-mobile nav ul li a{
+    color: #ffffff;
+    font-size: 20px;
+    font-weight: 300;
+    padding: 20px 4%;
+    display: block;
+}
+
+.menu-mobile nav ul li:hover a{
+    background-color: #4f05e4;
+}
+
+.overlay-menu {
+    background-color: #000000b3;
+    width: 100%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 8888;
+    display: none;
+}
+
+
+/* ESTILO DO TOPO DO SITE */
+
+section.topo-do-site {
+    padding: 40px 4%;
+}
+
+section.topo-do-site .flex {
+    align-items: center;
+    justify-content: center;
+    gap: 90px;
+}
+
+.txt-topo-site h1 {
+    color: #ffffff;
+    font-size: 40px;
+    line-height: 40px;
+}
+
+.txt-topo-site h1 span {
+    color: #4f05e4;
+}
+
+.txt-topo-site p {
+    color: #ffffff;
+    margin: 40px 0px;
+    font-weight: 200;
+    font-size: 16px;
+}
+
+.img-topo-site img {
+    width: 500px;
+    height: 500px;
+    position: relative;
+    animation: flutuar 2s ease-in-out infinite alternate;     
+}
+
+@keyframes flutuar {
+    0% {
+        top: 0;
+    }
+    100% {
+        top: 30px;
+    }
+}
+
+/* ESTILO DAS ESPECIALIDADES */
+
+section.especialidades {
+    padding: 50px 4%;
+}
+
+section.especialidades .flex {
+    gap: 60px;
+}
+
+.especialidades-box {
+    color: #ffffff;
+    padding: 20px;
+    border-radius: 20px;
+    margin-top: 60px;
+    transition: .2s;
+}
+
+.especialidades-box:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #ffffff6c;
+
+}
+
+.especialidades-box h3 {
+    font-size: 26px;
+    margin: 15px 0;
+}
+
+.especialidades-box p {
+    font-weight: 200;
+}
+
+/* ESTILO DA SESSAO SOBRE */
+
+section.sobre {
+    padding: 80px 4%;
+}
+
+.sobre .flex{
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+  flex-wrap: wrap; /* importante pro mobile */
+}
+
+.img-sobre {
+    flex: 0 0 clamp(240px, 25vw, 320px);
+    border-radius: 24px;
+    overflow: hidden;
+}
+
+.img-sobre img{
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  display: block;
+}
+
+.txt-sobre{
+  flex: 1;
+  min-width: 280px;
+  color: #ffffff;
+}
+
+.txt-sobre h2 {
+    font-size: 38px;
+    line-height: 40px;
+    margin-bottom: 30px;
+}
+
+.txt-sobre h2 span {
+    color: #4f05e4;
+    display: block;
+}
+
+.txt-sobre p {
+    margin: 30px 0;
+    font-weight: 200;
+    text-align: justify;
+}
+
+/* ESTILO SESSAO PORTIFOLIO */
+
+section.portfolio {
+    padding: 80px 4%;
+    box-shadow: 0 0 40px 10px #ffffff1d;
+}
+
+section.portfolio .flex {
+    justify-content: space-around;
+}
+
+.img-port {
+    width: 360px;
+    height: 460px;
+    background-size: cover;
+    background-position: 100% 0%;
+    transition: 8s;
+    cursor: pointer;
+    border-radius: 40px;
+    position: relative;
+    margin-top: 60px;
+}
+
+.img-port:hover {
+    background-position: 100% 100%;
+}
+
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #000000b8;
+    border-radius: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 600;
+    color: #ffffff;
+    opacity: 1;
+    transition: .5s;
+}
+
+.overlay:hover {
+    opacity: 0;
+}
+
+/* ESTILO SESSAO FORMULARIO */
+
+section.formulario {
+    padding: 80px 4%;
+}
+
+form {
+    max-width: 500px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 40px;
+}
+
+form input, form textarea {
+    width: 100%;
+    background-color: #7d7d7d6e;
+    border: 2px solid transparent;
+    outline: 0;
+    padding: 20px 15px;
+    border-radius: 15px;
+    color: #ffffff;
+    font-size: 18px;
+}
+
+form textarea {
+    resize: none;
+    height: 180px;
+    max-height: 300px;
+}
+
+form .btn-enviar {
+    margin-top: 20px;
+    text-align: center;
+}
+
+form .btn-enviar input {
+    width: 140px;
+    background-color: #4f05e4;
+    color: #ffffff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: .2s;
+}
+
+.form-content .error-text{
+  visibility: hidden;
+  color: #ff3b25;
+  display: block;
+  margin-top: 6px;
+}
+
+.form-content.error .error-text{
+  visibility: visible;
+}
+
+.form-content.error input,
+.form-content.error textarea {
+  border-color: #ff3b25;
+}
+
+.form-content.error a {
+    color: #ff3b25;
+    visibility: visible;
+}
+
+/* ESTILO SESSAO RODAPÉ */
+
+footer {
+    padding: 40px 4%;
+    box-shadow: 0 0 40px 10px #ffffff1d;
+}
+
+footer .logo-footer img {
+    width: 80px;
+    height: 80px;
+}
+
+footer .flex {
+    justify-content: space-between;
+    margin-bottom: 10px;
+}
+
+.footer-down {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 20px 0;
+    border-top: #4f05e4 2px solid;
+}
+
+.footer-down a {
+    text-decoration: none;
+    color: #ffffff;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* ====== CONTROLE MENU MOBILE (desktop vs mobile) ====== */
+
+/* Desktop: esconder hamburger e menu mobile */
+.btn-abrir-menu,
+.menu-mobile,
+.overlay-menu {
+  display: none;
+}
+
+/* ===== MODAL DE SUCESSO ===== */
+
+.modal {
+  position: fixed;
+  top:0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.7);
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;          
+  overflow-y: auto;      
+  z-index: 999;
+}
+
+.modal.show{
+  display: flex;
+}
+
+.modal-content{
+  background: #1f1f1f;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  max-width: 400px;
+  width: 90%;
+  border: 2px solid #4f05e4;
+  max-height: 90vh;       
+  overflow-y: auto;       
+}
+
+.modal-content h3, p{
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.modal-content button{
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #4f05e4;
+  color: #fff;
+  cursor: pointer;
+}
+
+/* =========================================================
+   ESTILO RESPONSIVIDADE (TABLET + MOBILE)
+   ========================================================= */
+@media screen and (max-width: 1020px) {
+
+  /* CLASSES GERAIS */
+  .flex {
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .interface {
+    padding: 0px 10px;
+    align-items: center;
+  }
+
+  h1 {
+    font-size: clamp(28px, 6vw, 40px) !important;
+    line-height: 1.05;
+  }
+
+  h2 {
+    font-size: clamp(24px, 4.5vw, 36px) !important;
+    line-height: 1.1;
+  }
+
+  h3 {
+    font-size: clamp(18px, 3.8vw, 26px) !important;
+    line-height: 1.15 !important;
+  }
+
+  p {
+    font-size: clamp(14px, 3.6vw, 18px) !important;
+    line-height: 1.6 !important;
+  }
+
+  /* HEADER */
+  .menu-desktop,
+  .btn-contato {
+    display: none;
+  }
+
+  header .interface {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  header .logo {
+    display: flex;
+    justify-content: left;
+    width: 100%;
+  }
+
+  /* Mostrar hamburger + preparar menu mobile no tablet/mobile */
+  .btn-abrir-menu {
+    display: flex;
+  }
+
+  .menu-mobile {
+    display: flex; /* continua “fechado” por width:0 até abrir no JS */
+  }
+
+  /* TOPO DO SITE */
+  /* Imagem antes do texto no mobile/tablet */
+  section.topo-do-site .img-topo-site { order: 1; }
+  section.topo-do-site .txt-topo-site { order: 2; }
+
+  section.topo-do-site .flex {
+    gap: 1px;
+  }
+
+  section.topo-do-site {
+    padding: 0;
+  }
+
+  .txt-topo-site {
+    padding: 0 10px;
+    padding-bottom: 60px;
+  }
+
+  .txt-topo-site h1,
+  .txt-topo-site p {
+    text-align: center;
+  }
+
+  /* IMAGEM DO TOPO - TABLET (padrão até 1020px) */
+  
+  .img-topo-site img {
+    width: min(380px, 70vw);
+    height: auto;
+  }
+
+  /* MINHAS ESPECIALIDADES */
+
+  section.especialidades {
+    padding: 0;
+  }
+
+  .especialidades-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin: 30px;
+    padding: 20px;
+  }
+
+  section.especialidades .flex {
+    gap: 10px;
+    padding: 10px;
+  }
+
+  /* SOBRE TEXTO E BOTOES */
+
+  .txt-sobre h2,
+  .txt-sobre p {
+    text-align: center;
+  }
+
+  .btn-social {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  /* PROJETOS */
+
+  section.portfolio .titulo {
+    margin-bottom: 30px;
+  }
+
+  section.portfolio .flex {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  section.portfolio .img-port {
+    width: 100%;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  section.portfolio .overlay {
+    border-radius: inherit;
+  }
+
+  /* FOOTER */
+
+  footer .interface {
+    text-align: center;
+  }
+
+  footer .footer-up .flex {
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  footer .logo-footer {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+  }
+
+  footer .btn-social {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  footer .footer-down {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 14px;
+  }
+
+  footer .email-logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  footer .email-link a {
+    display: inline-block;
+    text-align: center;
+  }
+}
+
+/* =========================================================
+   MOBILE (celular) 
+   ========================================================= */
+@media screen and (max-width: 480px) {
+
+  /* IMAGEM DO TOPO - MOBILE */
+  .img-topo-site img {
+    width: min(320px, 85vw);
+    height: auto;
+  }
+
+  /* SOBRE IMAGEM - MOBILE */
+  .img-sobre {
+    aspect-ratio: 1 / 1;
+  }
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+@media screen and (min-width: 481px) and (max-width: 1020px) {
+
+  /* SOBRE IMAGEM - TABLET */
+  .img-sobre {
+    aspect-ratio: 3 / 4;
+    max-width: 720px;
+  }
+}
